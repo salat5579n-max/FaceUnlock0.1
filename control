@@ -1,0 +1,9 @@
+Package: com.user.faceunlock
+Name: FaceUnlock
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Face unlock for iPhone 7 using the front camera and Vision
+Maintainer: user
+Author: user
+Section: Tweaks
